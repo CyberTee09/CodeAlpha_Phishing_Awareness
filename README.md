@@ -1,51 +1,62 @@
-# CodeAlpha Task 2 – Phishing Awareness Training
+# Phishing Awareness Training
 
-## Overview
+## CodeAlpha Cybersecurity Internship – Task 2
 
-This project was completed as part of my CodeAlpha Cyber Security Internship.
+### Overview
+This project is a phishing awareness training presentation created as part of my CodeAlpha Cybersecurity Internship.
 
-The project focuses on phishing awareness and educating users on how to recognize, prevent, and respond to phishing attacks.
+The purpose of the training is to educate users on how to recognize, prevent, and respond to phishing attacks.
 
-## Task Objectives
+## Objectives
 
-The training covers:
+- Explain what phishing is
+- Identify common phishing techniques
+- Recognize common phishing red flags
+- Understand why attackers use phishing
+- Demonstrate how suspicious messages and websites can be identified
+- Explain what to do when a phishing attempt is suspected
+- Provide practical security awareness tips
 
-- Recognizing phishing emails
-- Identifying fake websites
-- Understanding social engineering tactics
-- Understanding why attackers use phishing
-- Best practices for avoiding phishing attacks
-- Steps to take when phishing is suspected
-- Real-world phishing examples
-- Interactive phishing awareness quizzes
+## Topics Covered
 
-## Project Contents
+- What is Phishing?
+- Types of Phishing
+- Social Engineering
+- Why Attackers Use Phishing
+- Recognizing Fake Websites
+- Phishing Red Flags
+- Real-World Phishing Scenario
+- Phishing Awareness Quiz
+- What to Do If You Suspect Phishing
+- What to Do If You Have Been Phished
+- Prevention and Security Best Practices
 
-### Phishing Awareness Presentation
+## Practical Example
 
-A phishing awareness training presentation covering common phishing techniques, warning signs, prevention methods, and response actions.
+The presentation includes a simulated phishing email designed to demonstrate common warning signs such as:
 
-### Interactive Quiz
+- Suspicious sender address
+- Urgent language
+- Suspicious links
+- Requests for account verification
+- Threats of account suspension
 
-The presentation includes interactive questions designed to help users identify phishing attempts and recognize common red flags.
+The example is for educational purposes and does not represent a real phishing campaign.
+
+## Deliverables
+
+- Phishing awareness presentation
+- Presentation recording
+
 
 ## Tools Used
 
 - Canva
 - Microsoft PowerPoint
-- GitHub
+- CapCut
 
-## Topics Covered
+## Key Takeaway
 
-- Phishing
-- Social Engineering
-- Fake Websites
-- Phishing Red Flags
-- Attacker Objectives
-- Prevention
-- Response
-- Real-World Examples
+Phishing attacks often rely on social engineering to manipulate users into revealing sensitive information, transferring money, or interacting with malicious content.
 
-## Conclusion
-
-This project was created to improve awareness of phishing attacks and help users recognize common techniques used by attackers.
+Users should verify unexpected requests, inspect links carefully, avoid sharing credentials or OTPs, and report suspicious messages.
