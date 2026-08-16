@@ -22,6 +22,12 @@ The training covers:
 ## Project Contents
 
 ### Phishing Awareness Presentation
+- Presentation slides
+- Video presentation: [Watch the presentation] (https://drive.google.com/file/d/1s8UwlFcGjHuBqbTF_Qe5h4linZk93it4/view?usp=sharing)
+- Phishing awareness quiz
+
+
+### Phishing Awareness Presentation
 
 A phishing awareness training presentation covering common phishing techniques, warning signs, prevention methods, and response actions.
 
